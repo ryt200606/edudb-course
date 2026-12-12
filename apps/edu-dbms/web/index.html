@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>EduDB · 数据库内核实验台</title><link rel="stylesheet" href="style.css?v=4.1.0"><link rel="stylesheet" href="ch11.css?v=4.1.0"><link rel="stylesheet" href="diagnostics.css?v=4.1.0"><link rel="stylesheet" href="plan.css?v=4.1.0"><link rel="stylesheet" href="robustness.css?v=4.1.0"></head>
 <body>
-<header><div><span class="brand">EduDB <small class="help-version">4.0</small></span><span class="subtitle">数据库内核实验台</span></div><div class="connection"><span id="lamp"></span><span id="status">正在连接</span><button id="reconnect" title="恢复连接，关闭本页旧会话并新建会话">重新连接</button></div></header>
+<header><div><span class="brand">EduDB <small class="help-version">4.1</small></span><span class="subtitle">数据库内核实验台</span></div><div class="connection"><span id="lamp"></span><span id="status">正在连接</span><button id="reconnect" title="恢复连接，关闭本页旧会话并新建会话">重新连接</button></div></header>
 <div class="layout">
 <aside><div class="section-title">工作会话 <button id="new-session" title="新建独立会话">＋</button></div><div id="sessions"></div><div class="section-title">数据表 <button id="refresh-schema" title="刷新表结构">↻</button></div><div id="tables"></div><div class="aside-note">本地教学数据库<br>8 KiB 页 · 树 / 散列 / 位图<br>默认严格2PL · 多协议实验<br>所有会话共享同一服务内核</div></aside>
 <main>
@@ -33,7 +33,7 @@
 <div id="transfer-message" role="status"></div><pre id="transfer-result">尚未导入或导出。</pre>
 </section>
 <section id="help" class="tab-content" aria-label="第10到16章功能导航与使用帮助">
-<div class="help-heading"><div><p class="help-kicker">EDUDB 4.0 · 使用与教材路线</p><h2>从一条 SQL 到存储、并发与恢复</h2></div><div class="help-quick"><button data-help-jump="kernel">内核诊断</button><button data-help-jump="ch11">索引结构</button><button data-help-jump="interchange">导入导出</button></div></div>
+<div class="help-heading"><div><p class="help-kicker">EDUDB 4.1 · 使用与教材路线</p><h2>从一条 SQL 到存储、并发与恢复</h2></div><div class="help-quick"><button data-help-jump="kernel">内核诊断</button><button data-help-jump="ch11">索引结构</button><button data-help-jump="interchange">导入导出</button></div></div>
 <p class="help-intro">先启动独立演示库，使用demo_前缀准备数据。选择章节，展开步骤，再把<strong>一条SQL</strong>载入上方编辑器；由你点击执行。多会话实验按A/B标记切换，先结束已有事务再切换协议。</p>
 <div id="help-runtime" class="help-runtime" role="status">尚未取得实例模式。</div>
 <div id="help-chapters" class="help-chapters" role="group" aria-label="选择教材章节"></div>
